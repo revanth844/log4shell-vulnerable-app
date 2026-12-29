@@ -23,3 +23,9 @@ dependencies {
 test {
 	useJUnitPlatform()
 }
+ext['log4j2.version'] = '2.25.5'
+ext['jackson-bom.version'] = '2.21.10'
+ext['tomcat.version'] = '9.0.121'
+ext['logback.version'] = '1.6.5'
+ext['json-smart.version'] = '2.4.9'
+ext['json-path.version'] = '2.9.0'
